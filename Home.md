@@ -1,1 +1,1 @@
-Welcome to the TALLER1-GS wiki!
+### ![Universidad de los llanos](http://virtual2.unillanos.edu.co/imagenes/unillanos_logo.png)Bienvenidos a la wiki del sistema de conteo de caracteres y palabras, aquí encontraran las pautas para correcta codificación del sistema, esto con el fin de construir un código eficiente, limpio y sobre todo un código de fácil soporte.
